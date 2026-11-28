@@ -696,6 +696,124 @@
       "generalNotes": "2 heavy sets, 1 light set",
       "sessions": [
         {
+          "id": "1795876331838-17efx",
+          "date": "2026-11-28",
+          "dayId": "user_default_pull",
+          "dayName": "Pull",
+          "bodyWeight": null,
+          "exercises": [
+            {
+              "exerciseId": "lat_pulldown",
+              "sets": [
+                {
+                  "weight": 65,
+                  "reps": 7,
+                  "note": ""
+                },
+                {
+                  "weight": 65,
+                  "reps": 6,
+                  "note": ""
+                },
+                {
+                  "weight": 60,
+                  "reps": 6,
+                  "note": ""
+                }
+              ],
+              "variant": "MAG"
+            },
+            {
+              "exerciseId": "low_rows_v_bar",
+              "sets": [
+                {
+                  "weight": 80,
+                  "reps": 12,
+                  "note": ""
+                },
+                {
+                  "weight": 80,
+                  "reps": 11,
+                  "note": ""
+                },
+                {
+                  "weight": 80,
+                  "reps": 11,
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "exerciseId": "facepulls",
+              "sets": [
+                {
+                  "weight": 40,
+                  "reps": 9,
+                  "note": ""
+                },
+                {
+                  "weight": 40,
+                  "reps": 8,
+                  "note": ""
+                },
+                {
+                  "weight": 40,
+                  "reps": 8,
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "exerciseId": "preacher_curl",
+              "sets": [
+                {
+                  "weight": 15,
+                  "reps": 6,
+                  "note": ""
+                },
+                {
+                  "weight": 15,
+                  "reps": 5,
+                  "note": ""
+                },
+                {
+                  "weight": 12.5,
+                  "reps": 8,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "cable_unilateral_curl",
+              "sets": [
+                {
+                  "weight": 20,
+                  "reps": 6,
+                  "note": ""
+                },
+                {
+                  "weight": 15,
+                  "reps": 8,
+                  "note": ""
+                },
+                {
+                  "weight": 15,
+                  "reps": 8,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            }
+          ],
+          "notes": "",
+          "muscleGroups": [
+            "back",
+            "biceps",
+            "shoulders"
+          ]
+        },
+        {
           "id": "1795782027248-w6ydu",
           "date": "2026-11-27",
           "dayId": "user_default_lower",
