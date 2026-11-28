@@ -19939,7 +19939,7 @@
                   "origWeight": 27
                 },
                 {
-                  "weight": 54.0,
+                  "weight": 54,
                   "reps": 11,
                   "note": "",
                   "origWeight": 32
@@ -27898,13 +27898,13 @@
                   "origWeight": 45
                 },
                 {
-                  "weight": 26.0,
+                  "weight": 26,
                   "reps": 16,
                   "note": "",
                   "origWeight": 50
                 },
                 {
-                  "weight": 26.0,
+                  "weight": 26,
                   "reps": 16,
                   "note": "",
                   "origWeight": 50
@@ -28048,7 +28048,7 @@
               "exerciseId": "cable_unilateral_curl",
               "sets": [
                 {
-                  "weight": 8.0,
+                  "weight": 8,
                   "reps": 11,
                   "note": "",
                   "origWeight": 14
@@ -28127,7 +28127,9 @@
         "inclined_curl_db",
         "preacher_curl"
       ],
-      "exerciseNotes": {},
+      "exerciseNotes": {
+        "lat_pulldown": ""
+      },
       "bodyWeightLog": [],
       "deletedSessionIds": [
         "1795532803238-tc078"
