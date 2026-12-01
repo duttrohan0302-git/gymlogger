@@ -696,6 +696,171 @@
       "generalNotes": "2 heavy sets, 1 light set",
       "sessions": [
         {
+          "id": "1796101648596-drstp",
+          "date": "2026-12-01",
+          "dayId": "user_default_upper",
+          "dayName": "Upper",
+          "bodyWeight": null,
+          "exercises": [
+            {
+              "exerciseId": "custom_military_press_1777469843395",
+              "sets": [
+                {
+                  "weight": 47,
+                  "reps": 4,
+                  "note": ""
+                },
+                {
+                  "weight": 47,
+                  "reps": 3,
+                  "note": ""
+                },
+                {
+                  "weight": 45,
+                  "reps": 6,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "inclined_db_press",
+              "sets": [
+                {
+                  "weight": 25,
+                  "reps": 5,
+                  "note": ""
+                },
+                {
+                  "weight": 25,
+                  "reps": 4,
+                  "note": ""
+                },
+                {
+                  "weight": 20,
+                  "reps": 5,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "lat_pulldown",
+              "sets": [
+                {
+                  "weight": 60,
+                  "reps": 6,
+                  "note": ""
+                },
+                {
+                  "weight": 60,
+                  "reps": 6,
+                  "note": ""
+                },
+                {
+                  "weight": 60,
+                  "reps": 6,
+                  "note": ""
+                }
+              ],
+              "note": "",
+              "variant": "MAG"
+            },
+            {
+              "exerciseId": "rear_delt_machine",
+              "sets": [
+                {
+                  "weight": 45,
+                  "reps": 7,
+                  "note": ""
+                },
+                {
+                  "weight": 45,
+                  "reps": 6,
+                  "note": ""
+                },
+                {
+                  "weight": 40,
+                  "reps": 6,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "pec_fly_machine",
+              "sets": [
+                {
+                  "weight": 60,
+                  "reps": 6,
+                  "note": "slow - other pec fly machine"
+                },
+                {
+                  "weight": 55,
+                  "reps": 7,
+                  "note": ""
+                },
+                {
+                  "weight": 55,
+                  "reps": 6,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "inclined_curl_db",
+              "sets": [
+                {
+                  "weight": 15,
+                  "reps": 6,
+                  "note": ""
+                },
+                {
+                  "weight": 15,
+                  "reps": 5,
+                  "note": ""
+                },
+                {
+                  "weight": 12.5,
+                  "reps": 6,
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "exerciseId": "tricep_overhead_rope",
+              "sets": [
+                {
+                  "weight": 45,
+                  "reps": 9,
+                  "note": ""
+                },
+                {
+                  "weight": 45,
+                  "reps": 8,
+                  "note": ""
+                },
+                {
+                  "weight": 40,
+                  "reps": 9,
+                  "note": ""
+                }
+              ],
+              "note": "",
+              "variant": "Rod"
+            }
+          ],
+          "notes": "",
+          "muscleGroups": [
+            "back",
+            "biceps",
+            "chest",
+            "triceps",
+            "shoulders"
+          ]
+        },
+        {
           "id": "1796041418688-nblge",
           "date": "2026-11-30",
           "dayId": "user_default_legs",
