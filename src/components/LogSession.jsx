@@ -1,4 +1,4 @@
-import { useState, useCallback, useEffect, useMemo, useRef } from 'react'
+import { useState, useCallback, useEffect, useLayoutEffect, useMemo, useRef } from 'react'
 import { Plus, Trash2, X, Check, Loader, ArrowUp, ArrowDown, Link2, Trophy, History, ChevronLeft } from 'lucide-react'
 import { useStore, getLastSession, genId, localDate, loadDraft, saveDraft, clearDraft } from '../lib/store'
 import { matchDay, sessionGroups, exerciseMap } from '../lib/sessions'
@@ -237,9 +237,15 @@ export default function LogSession({ splitDay, onDone, onBack }) {
     // (matched on exercises trained, not on the button that was tapped)
     const lastMatchingSession = sessions.find(s => matchDay(s, splitDays, exById)?.id === splitDay.id)
     if (lastMatchingSession) {
+      // Exercise list/order from that day, but sets from the most recent time
+      // each exercise was done (same variant if possible), on any kind of day
+      const latestSets = ex => {
+        const hit = sessions.find(s => s.exercises?.some(e => e.exerciseId === ex.exerciseId && (e.variant || null) === (ex.variant || null)))
+        return hit ? hit.exercises.find(e => e.exerciseId === ex.exerciseId && (e.variant || null) === (ex.variant || null)).sets : ex.sets
+      }
       return lastMatchingSession.exercises.map(ex => ({
         exerciseId: ex.exerciseId,
-        sets: ex.sets.map(s => ({ ...s, note: s.note || '' })),
+        sets: latestSets(ex).map(s => ({ ...s, note: s.note || '' })),
         ...(ex.variant ? { variant: ex.variant } : {}),
         ...(ex.superset ? { superset: ex.superset } : {}),
       }))
@@ -283,8 +289,20 @@ export default function LogSession({ splitDay, onDone, onBack }) {
     setDraft(d => cleanSupersets(d.filter(e => e.exerciseId !== exerciseId)))
   }, [])
 
+  // Keep a moved card under your thumb: scroll by however far it jumped
+  const moving = useRef(null)
+  useLayoutEffect(() => {
+    if (!moving.current) return
+    const { id, top } = moving.current
+    moving.current = null
+    const el = document.querySelector(`[data-ex="${CSS.escape(id)}"]`)
+    if (el) window.scrollBy(0, el.getBoundingClientRect().top - top)
+  })
+
   const moveExercise = useCallback((index, dir) => {
     setDraft(d => {
+      const el = d[index] && document.querySelector(`[data-ex="${CSS.escape(d[index].exerciseId)}"]`)
+      if (el) moving.current = { id: d[index].exerciseId, top: el.getBoundingClientRect().top }
       const j = index + dir
       if (j < 0 || j >= d.length) return d
       const next = [...d]
@@ -425,7 +443,7 @@ export default function LogSession({ splitDay, onDone, onBack }) {
             const linkedPrev = i > 0 && e.superset && draft[i - 1].superset === e.superset
             const linkedNext = i < draft.length - 1 && e.superset && draft[i + 1].superset === e.superset
             return (
-              <div key={e.exerciseId}>
+              <div key={e.exerciseId} data-ex={e.exerciseId}>
                 {e.superset && !linkedPrev && (
                   <p className="text-[10px] font-semibold text-purple-400 uppercase tracking-wider mb-1 pl-1">Superset · alternate sets between these</p>
                 )}
