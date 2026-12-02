@@ -696,6 +696,124 @@
       "generalNotes": "2 heavy sets, 1 light set",
       "sessions": [
         {
+          "id": "1796188101710-qcky9",
+          "date": "2026-12-02",
+          "dayId": "user_default_lower",
+          "dayName": "Lower",
+          "bodyWeight": null,
+          "exercises": [
+            {
+              "exerciseId": "custom_rdl_barbell_1777542610999",
+              "sets": [
+                {
+                  "weight": 72,
+                  "reps": 6,
+                  "note": ""
+                },
+                {
+                  "weight": 72,
+                  "reps": 7,
+                  "note": ""
+                },
+                {
+                  "weight": 72,
+                  "reps": 7,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "leg_curl",
+              "sets": [
+                {
+                  "weight": 80,
+                  "reps": 11,
+                  "note": ""
+                },
+                {
+                  "weight": 80,
+                  "reps": 7,
+                  "note": ""
+                },
+                {
+                  "weight": 75,
+                  "reps": 13,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "leg_extension",
+              "sets": [
+                {
+                  "weight": 85,
+                  "reps": 9,
+                  "note": ""
+                },
+                {
+                  "weight": 85,
+                  "reps": 10,
+                  "note": ""
+                },
+                {
+                  "weight": 75,
+                  "reps": 14,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "calves",
+              "sets": [
+                {
+                  "weight": 70,
+                  "reps": 16,
+                  "note": ""
+                },
+                {
+                  "weight": 70,
+                  "reps": 14,
+                  "note": ""
+                },
+                {
+                  "weight": 70,
+                  "reps": 14,
+                  "note": ""
+                }
+              ],
+              "variant": "Smith"
+            },
+            {
+              "exerciseId": "abs_crunch_rope",
+              "sets": [
+                {
+                  "weight": 70,
+                  "reps": 16,
+                  "note": ""
+                },
+                {
+                  "weight": 70,
+                  "reps": 14,
+                  "note": ""
+                },
+                {
+                  "weight": 70,
+                  "reps": 10,
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "notes": "",
+          "muscleGroups": [
+            "abs",
+            "legs"
+          ]
+        },
+        {
           "id": "1796101648596-drstp",
           "date": "2026-12-01",
           "dayId": "user_default_upper",
