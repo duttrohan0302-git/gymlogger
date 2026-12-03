@@ -1853,21 +1853,25 @@
               "exerciseId": "custom_rdl_barbell_1777542610999",
               "sets": [
                 {
-                  "weight": 40,
+                  "weight": 37,
                   "reps": 9,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 40
                 },
                 {
-                  "weight": 40,
+                  "weight": 37,
                   "reps": 9,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 40
                 },
                 {
-                  "weight": 60,
+                  "weight": 57,
                   "reps": 7,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 60
                 }
-              ]
+              ],
+              "note": "[India bar 17 kg, was counted as 20: −3 kg]"
             },
             {
               "exerciseId": "hack_squat",
@@ -2032,22 +2036,25 @@
               "exerciseId": "custom_military_press_1777469843395",
               "sets": [
                 {
-                  "weight": 50,
+                  "weight": 47,
                   "reps": 2,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 50
                 },
                 {
-                  "weight": 45,
+                  "weight": 42,
                   "reps": 7,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 45
                 },
                 {
-                  "weight": 45,
+                  "weight": 42,
                   "reps": 6,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 45
                 }
               ],
-              "note": ""
+              "note": "[India bar 17 kg, was counted as 20: −3 kg]"
             }
           ],
           "notes": ""
@@ -2303,22 +2310,25 @@
               "exerciseId": "custom_rdl_barbell_1777542610999",
               "sets": [
                 {
-                  "weight": 60,
+                  "weight": 57,
                   "reps": 8,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 60
                 },
                 {
-                  "weight": 60,
+                  "weight": 57,
                   "reps": 7,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 60
                 },
                 {
-                  "weight": 40,
+                  "weight": 37,
                   "reps": 8,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 40
                 }
               ],
-              "note": ""
+              "note": "[India bar 17 kg, was counted as 20: −3 kg]"
             }
           ],
           "notes": ""
@@ -2418,22 +2428,25 @@
               "exerciseId": "bench_press",
               "sets": [
                 {
-                  "weight": 70,
+                  "weight": 67,
                   "reps": 5,
-                  "note": "each side smith machine"
+                  "note": "each side smith machine",
+                  "origWeight": 70
                 },
                 {
-                  "weight": 65,
+                  "weight": 62,
                   "reps": 6,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 65
                 },
                 {
-                  "weight": 65,
+                  "weight": 62,
                   "reps": 5,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 65
                 }
               ],
-              "note": ""
+              "note": "[India bar 17 kg, was counted as 20: −3 kg]"
             },
             {
               "exerciseId": "shoulder_press_db",
@@ -2813,22 +2826,25 @@
               "exerciseId": "custom_military_press_1777469843395",
               "sets": [
                 {
-                  "weight": 50,
+                  "weight": 47,
                   "reps": 5,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 50
                 },
                 {
-                  "weight": 45,
+                  "weight": 42,
                   "reps": 7,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 45
                 },
                 {
-                  "weight": 45,
+                  "weight": 42,
                   "reps": 6,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 45
                 }
               ],
-              "note": ""
+              "note": "[India bar 17 kg, was counted as 20: −3 kg]"
             },
             {
               "exerciseId": "inclined_db_press",
@@ -2909,21 +2925,25 @@
               "exerciseId": "custom_rdl_barbell_1777542610999",
               "sets": [
                 {
-                  "weight": 40,
+                  "weight": 37,
                   "reps": 8,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 40
                 },
                 {
-                  "weight": 40,
+                  "weight": 37,
                   "reps": 7,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 40
                 },
                 {
-                  "weight": 40,
+                  "weight": 37,
                   "reps": 7,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 40
                 }
-              ]
+              ],
+              "note": "[India bar 17 kg, was counted as 20: −3 kg]"
             },
             {
               "exerciseId": "abs_crunch_rope",
@@ -3223,22 +3243,25 @@
               "exerciseId": "bench_press",
               "sets": [
                 {
-                  "weight": 70,
+                  "weight": 67,
                   "reps": 4,
-                  "note": "each side smith machine"
+                  "note": "each side smith machine",
+                  "origWeight": 70
                 },
                 {
-                  "weight": 65,
+                  "weight": 62,
                   "reps": 6,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 65
                 },
                 {
-                  "weight": 65,
+                  "weight": 62,
                   "reps": 5,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 65
                 }
               ],
-              "note": ""
+              "note": "[India bar 17 kg, was counted as 20: −3 kg]"
             },
             {
               "exerciseId": "shoulder_press_db",
@@ -3359,16 +3382,19 @@
               "exerciseId": "custom_rdl_barbell_1777542610999",
               "sets": [
                 {
-                  "weight": 60,
+                  "weight": 57,
                   "reps": 7,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 60
                 },
                 {
-                  "weight": 60,
+                  "weight": 57,
                   "reps": 6,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 60
                 }
-              ]
+              ],
+              "note": "[India bar 17 kg, was counted as 20: −3 kg]"
             },
             {
               "exerciseId": "abs_crunch_rope",
@@ -3744,22 +3770,25 @@
               "exerciseId": "custom_military_press_1777469843395",
               "sets": [
                 {
-                  "weight": 45,
+                  "weight": 42,
                   "reps": 3,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 45
                 },
                 {
-                  "weight": 45,
+                  "weight": 42,
                   "reps": 4,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 45
                 },
                 {
-                  "weight": 40,
+                  "weight": 37,
                   "reps": 5,
-                  "note": ""
+                  "note": "",
+                  "origWeight": 40
                 }
               ],
-              "note": ""
+              "note": "[India bar 17 kg, was counted as 20: −3 kg]"
             },
             {
               "exerciseId": "lateral_raise_db",
