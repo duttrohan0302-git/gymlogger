@@ -696,120 +696,6 @@
       "generalNotes": "2 heavy sets, 1 light set",
       "sessions": [
         {
-          "id": "1796272676607-6i2jy",
-          "date": "2026-12-02",
-          "dayId": "user_default_legs",
-          "dayName": "Legs",
-          "bodyWeight": null,
-          "exercises": [
-            {
-              "exerciseId": "barbell_squat",
-              "sets": [
-                {
-                  "weight": 72,
-                  "reps": 6,
-                  "note": ""
-                },
-                {
-                  "weight": 72,
-                  "reps": 6,
-                  "note": ""
-                },
-                {
-                  "weight": 72,
-                  "reps": 5,
-                  "note": ""
-                }
-              ]
-            },
-            {
-              "exerciseId": "custom_rdl_barbell_1777542610999",
-              "sets": [
-                {
-                  "weight": 72,
-                  "reps": 6,
-                  "note": ""
-                },
-                {
-                  "weight": 72,
-                  "reps": 7,
-                  "note": ""
-                },
-                {
-                  "weight": 72,
-                  "reps": 7,
-                  "note": ""
-                }
-              ]
-            },
-            {
-              "exerciseId": "leg_press_lying",
-              "sets": [
-                {
-                  "weight": 120,
-                  "reps": 11,
-                  "note": ""
-                },
-                {
-                  "weight": 120,
-                  "reps": 12,
-                  "note": ""
-                },
-                {
-                  "weight": 120,
-                  "reps": 10,
-                  "note": ""
-                }
-              ]
-            },
-            {
-              "exerciseId": "leg_extension",
-              "sets": [
-                {
-                  "weight": 85,
-                  "reps": 9,
-                  "note": ""
-                },
-                {
-                  "weight": 85,
-                  "reps": 10,
-                  "note": ""
-                },
-                {
-                  "weight": 75,
-                  "reps": 14,
-                  "note": ""
-                }
-              ]
-            },
-            {
-              "exerciseId": "abs_crunch_rope",
-              "sets": [
-                {
-                  "weight": 70,
-                  "reps": 16,
-                  "note": ""
-                },
-                {
-                  "weight": 70,
-                  "reps": 14,
-                  "note": ""
-                },
-                {
-                  "weight": 70,
-                  "reps": 10,
-                  "note": ""
-                }
-              ]
-            }
-          ],
-          "notes": "",
-          "muscleGroups": [
-            "abs",
-            "legs"
-          ]
-        },
-        {
           "id": "1796188101710-qcky9",
           "date": "2026-12-02",
           "dayId": "user_default_lower",
@@ -28787,7 +28673,8 @@
       },
       "bodyWeightLog": [],
       "deletedSessionIds": [
-        "1795532803238-tc078"
+        "1795532803238-tc078",
+        "1796272676607-6i2jy"
       ],
       "id": "user_default",
       "muscleGroupNotes": {
