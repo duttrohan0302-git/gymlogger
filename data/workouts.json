@@ -696,6 +696,170 @@
       "generalNotes": "2 heavy sets, 1 light set",
       "sessions": [
         {
+          "id": "1796294593574-q5873",
+          "date": "2026-12-03",
+          "dayId": "user_default_upper",
+          "dayName": "Upper",
+          "bodyWeight": null,
+          "exercises": [
+            {
+              "exerciseId": "bench_press",
+              "sets": [
+                {
+                  "weight": 67,
+                  "reps": 4,
+                  "note": "each side smith machine"
+                },
+                {
+                  "weight": 67,
+                  "reps": 4,
+                  "note": ""
+                },
+                {
+                  "weight": 57,
+                  "reps": 6,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "shoulder_press_db",
+              "sets": [
+                {
+                  "weight": 22.5,
+                  "reps": 6,
+                  "note": ""
+                },
+                {
+                  "weight": 22.5,
+                  "reps": 4,
+                  "note": ""
+                },
+                {
+                  "weight": 17.5,
+                  "reps": 8,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "lat_pulldown",
+              "sets": [
+                {
+                  "weight": 65,
+                  "reps": 6,
+                  "note": ""
+                },
+                {
+                  "weight": 65,
+                  "reps": 6,
+                  "note": ""
+                },
+                {
+                  "weight": 60,
+                  "reps": 5,
+                  "note": ""
+                }
+              ],
+              "variant": "MAG"
+            },
+            {
+              "exerciseId": "cable_fly",
+              "sets": [
+                {
+                  "weight": 25,
+                  "reps": 7,
+                  "note": "close cable cable"
+                },
+                {
+                  "weight": 25,
+                  "reps": 6,
+                  "note": ""
+                },
+                {
+                  "weight": 20,
+                  "reps": 9,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "tricep_single_arm_ext",
+              "sets": [
+                {
+                  "weight": 25,
+                  "reps": 4,
+                  "note": ""
+                },
+                {
+                  "weight": 20,
+                  "reps": 7,
+                  "note": ""
+                },
+                {
+                  "weight": 20,
+                  "reps": 8,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "low_rows_v_bar",
+              "sets": [
+                {
+                  "weight": 80,
+                  "reps": 11,
+                  "note": ""
+                },
+                {
+                  "weight": 80,
+                  "reps": 11,
+                  "note": ""
+                },
+                {
+                  "weight": 80,
+                  "reps": 11,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "cable_unilateral_curl",
+              "sets": [
+                {
+                  "weight": 20,
+                  "reps": 8,
+                  "note": ""
+                },
+                {
+                  "weight": 20,
+                  "reps": 8,
+                  "note": ""
+                },
+                {
+                  "weight": 15,
+                  "reps": 8,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            }
+          ],
+          "notes": "",
+          "muscleGroups": [
+            "back",
+            "biceps",
+            "chest",
+            "triceps",
+            "shoulders"
+          ]
+        },
+        {
           "id": "1796188101710-qcky9",
           "date": "2026-12-02",
           "dayId": "user_default_lower",
