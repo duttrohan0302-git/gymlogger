@@ -245,7 +245,7 @@ export default function LogSession({ splitDay, onDone, onBack }) {
       }
       return lastMatchingSession.exercises.map(ex => ({
         exerciseId: ex.exerciseId,
-        sets: latestSets(ex).map(s => ({ ...s, note: s.note || '' })),
+        sets: latestSets(ex).map(s => ({ weight: s.weight ?? null, reps: s.reps ?? null, note: '' })),
         ...(ex.variant ? { variant: ex.variant } : {}),
         ...(ex.superset ? { superset: ex.superset } : {}),
       }))
@@ -338,7 +338,7 @@ export default function LogSession({ splitDay, onDone, onBack }) {
 
   const addExercise = useCallback((exerciseId) => {
     const last = getLastSession(sessions, exerciseId)
-    const sets = last?.sets.map(s => ({ ...s })) || [{ weight: null, reps: null, note: '' }]
+    const sets = last?.sets.map(s => ({ weight: s.weight ?? null, reps: s.reps ?? null, note: '' })) || [{ weight: null, reps: null, note: '' }]
     const lastVariant = sessions.find(s => s.exercises?.some(e => e.exerciseId === exerciseId))
       ?.exercises.find(e => e.exerciseId === exerciseId)?.variant
     setDraft(d => [...d, { exerciseId, sets, note: '', ...(lastVariant ? { variant: lastVariant } : {}) }])
