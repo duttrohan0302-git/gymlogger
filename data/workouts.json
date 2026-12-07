@@ -696,6 +696,137 @@
       "generalNotes": "Taking it easy from 7th dec till doctor clears me regarding vitreous tag in my left retina \n2 heavy sets, 1 light set",
       "sessions": [
         {
+          "id": "1796649878732-ycdmu",
+          "date": "2026-12-07",
+          "dayId": "user_default_upper",
+          "dayName": "Upper",
+          "bodyWeight": null,
+          "exercises": [
+            {
+              "exerciseId": "inclined_db_press",
+              "sets": [
+                {
+                  "weight": 18,
+                  "reps": 14,
+                  "note": ""
+                },
+                {
+                  "weight": 18,
+                  "reps": 10,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "lat_pulldown",
+              "sets": [
+                {
+                  "weight": 39,
+                  "reps": 18,
+                  "note": ""
+                },
+                {
+                  "weight": 45,
+                  "reps": 12,
+                  "note": ""
+                }
+              ],
+              "note": "",
+              "variant": "Wide bar"
+            },
+            {
+              "exerciseId": "pec_fly_machine",
+              "sets": [
+                {
+                  "weight": 52,
+                  "reps": 12,
+                  "note": ""
+                },
+                {
+                  "weight": 52,
+                  "reps": 10,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "diverging_seated_row",
+              "sets": [
+                {
+                  "weight": 32,
+                  "reps": 13,
+                  "note": ""
+                },
+                {
+                  "weight": 32,
+                  "reps": 12,
+                  "note": ""
+                }
+              ],
+              "note": "",
+              "variant": "Vertical"
+            },
+            {
+              "exerciseId": "inclined_curl_db",
+              "sets": [
+                {
+                  "weight": 8,
+                  "reps": 12,
+                  "note": ""
+                },
+                {
+                  "weight": 8,
+                  "reps": 12,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "tricep_single_arm_ext",
+              "sets": [
+                {
+                  "weight": 4.5,
+                  "reps": 14,
+                  "note": ""
+                },
+                {
+                  "weight": 4.5,
+                  "reps": 12,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "lateral_raise_db",
+              "sets": [
+                {
+                  "weight": 6,
+                  "reps": 16,
+                  "note": ""
+                },
+                {
+                  "weight": 6,
+                  "reps": 16,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            }
+          ],
+          "notes": "Low energy, maybe cause of travelling plus mental block because of vitreous tag news",
+          "muscleGroups": [
+            "back",
+            "biceps",
+            "chest",
+            "triceps",
+            "shoulders"
+          ]
+        },
+        {
           "id": "1796294593574-q5873",
           "date": "2026-12-03",
           "dayId": "user_default_upper",
