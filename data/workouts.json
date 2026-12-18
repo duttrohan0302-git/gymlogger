@@ -696,6 +696,131 @@
       "generalNotes": "Taking it easy from 7th dec till doctor clears me regarding vitreous tag in my left retina \n2 heavy sets, 1 light set",
       "sessions": [
         {
+          "id": "1797594222494-c4htz",
+          "date": "2026-12-18",
+          "dayId": "user_default_lower",
+          "dayName": "Lower",
+          "bodyWeight": null,
+          "exercises": [
+            {
+              "exerciseId": "bulgarian_split_squat",
+              "sets": [
+                {
+                  "weight": 10,
+                  "reps": 8,
+                  "note": ""
+                },
+                {
+                  "weight": 10,
+                  "reps": 8,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "custom_rdl_barbell_1777542610999",
+              "sets": [
+                {
+                  "weight": 40,
+                  "reps": 10,
+                  "note": ""
+                },
+                {
+                  "weight": 40,
+                  "reps": 10,
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "exerciseId": "leg_press_sitting",
+              "sets": [
+                {
+                  "weight": 52,
+                  "reps": 11,
+                  "note": ""
+                },
+                {
+                  "weight": 52,
+                  "reps": 12,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "custom_leg_curl_lying__1779273848725",
+              "sets": [
+                {
+                  "weight": 32,
+                  "reps": 10,
+                  "note": ""
+                },
+                {
+                  "weight": 32,
+                  "reps": 10,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "hip_abductor",
+              "sets": [
+                {
+                  "weight": 32,
+                  "reps": 16,
+                  "note": ""
+                },
+                {
+                  "weight": 32,
+                  "reps": 16,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "calves",
+              "sets": [
+                {
+                  "weight": 40,
+                  "reps": 16,
+                  "note": ""
+                },
+                {
+                  "weight": 40,
+                  "reps": 16,
+                  "note": ""
+                }
+              ],
+              "variant": "Smith"
+            },
+            {
+              "exerciseId": "custom_abdominal_1780137674095",
+              "sets": [
+                {
+                  "weight": 32,
+                  "reps": 16,
+                  "note": ""
+                },
+                {
+                  "weight": 32,
+                  "reps": 16,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            }
+          ],
+          "notes": "",
+          "muscleGroups": [
+            "abs",
+            "legs"
+          ]
+        },
+        {
           "id": "1797591197882-niofh",
           "date": "2026-12-17",
           "dayId": "user_default_upper",
