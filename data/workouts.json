@@ -455,6 +455,13 @@
       "muscleGroup": "triceps",
       "movementGroupId": null,
       "notes": "Hits well"
+    },
+    {
+      "id": "custom_pull_ups_1798031195202",
+      "name": "Pull-ups",
+      "muscleGroup": "back",
+      "movementGroupId": null,
+      "notes": ""
     }
   ],
   "movementGroups": [
