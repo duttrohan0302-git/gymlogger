@@ -703,6 +703,127 @@
       "generalNotes": "Taking it easy from 7th dec till doctor clears me regarding vitreous tag in my left retina \n2 heavy sets, 1 light set",
       "sessions": [
         {
+          "id": "1798110228718-40syo",
+          "date": "2026-12-23",
+          "dayId": "user_default_pull",
+          "dayName": "Pull",
+          "bodyWeight": null,
+          "exercises": [
+            {
+              "exerciseId": "custom_pull_ups_1798031195202",
+              "sets": [
+                {
+                  "weight": null,
+                  "reps": 6,
+                  "note": ""
+                }
+              ],
+              "note": "",
+              "variant": "Bodyweight"
+            },
+            {
+              "exerciseId": "lat_pulldown",
+              "sets": [
+                {
+                  "weight": 45,
+                  "reps": 12,
+                  "note": ""
+                },
+                {
+                  "weight": 45,
+                  "reps": 9,
+                  "note": ""
+                }
+              ],
+              "variant": "Wide bar"
+            },
+            {
+              "exerciseId": "rear_delt_machine",
+              "sets": [
+                {
+                  "weight": 39,
+                  "reps": 12,
+                  "note": ""
+                },
+                {
+                  "weight": 39,
+                  "reps": 9,
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "exerciseId": "chest_supported_row",
+              "sets": [
+                {
+                  "weight": 32,
+                  "reps": 10,
+                  "note": ""
+                },
+                {
+                  "weight": 32,
+                  "reps": 12,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "preacher_curl",
+              "sets": [
+                {
+                  "weight": 10,
+                  "reps": 10,
+                  "note": ""
+                },
+                {
+                  "weight": 10,
+                  "reps": 10,
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "exerciseId": "cable_unilateral_curl",
+              "sets": [
+                {
+                  "weight": 6.8,
+                  "reps": 11,
+                  "note": ""
+                },
+                {
+                  "weight": 6.8,
+                  "reps": 12,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "dumbbell_shrugs",
+              "sets": [
+                {
+                  "weight": 20,
+                  "reps": 14,
+                  "note": ""
+                },
+                {
+                  "weight": 20,
+                  "reps": 14,
+                  "note": ""
+                }
+              ],
+              "variant": "Dumbbell"
+            }
+          ],
+          "notes": "",
+          "muscleGroups": [
+            "back",
+            "biceps",
+            "shoulders"
+          ]
+        },
+        {
           "id": "1797853989604-mklim",
           "date": "2026-12-21",
           "dayId": "user_default_push",
