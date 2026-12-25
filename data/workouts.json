@@ -703,6 +703,147 @@
       "generalNotes": "Taking it easy from 7th dec till doctor clears me regarding vitreous tag in my left retina \n2 heavy sets, 1 light set",
       "sessions": [
         {
+          "id": "1798199956291-fqfv0",
+          "date": "2026-12-25",
+          "dayId": "user_default_upper",
+          "dayName": "Upper",
+          "bodyWeight": null,
+          "exercises": [
+            {
+              "exerciseId": "bench_press",
+              "sets": [
+                {
+                  "weight": 50,
+                  "reps": 9,
+                  "note": ""
+                },
+                {
+                  "weight": 50,
+                  "reps": 8,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "inclined_db_press",
+              "sets": [
+                {
+                  "weight": 18,
+                  "reps": 10,
+                  "note": ""
+                },
+                {
+                  "weight": 18,
+                  "reps": 9,
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "exerciseId": "pec_fly_machine",
+              "sets": [
+                {
+                  "weight": 32,
+                  "reps": 8,
+                  "note": ""
+                },
+                {
+                  "weight": 32,
+                  "reps": 7,
+                  "note": ""
+                }
+              ],
+              "variant": "Elbow pectoral fly"
+            },
+            {
+              "exerciseId": "diverging_seated_row",
+              "sets": [
+                {
+                  "weight": 32,
+                  "reps": 11,
+                  "note": ""
+                },
+                {
+                  "weight": 32,
+                  "reps": 11,
+                  "note": ""
+                }
+              ],
+              "variant": "Vertical"
+            },
+            {
+              "exerciseId": "lat_pulldown",
+              "sets": [
+                {
+                  "weight": 45,
+                  "reps": 12,
+                  "note": ""
+                },
+                {
+                  "weight": 45,
+                  "reps": 12,
+                  "note": ""
+                }
+              ],
+              "variant": "Horizontal bar"
+            },
+            {
+              "exerciseId": "inclined_curl_db",
+              "sets": [
+                {
+                  "weight": 10,
+                  "reps": 10,
+                  "note": ""
+                },
+                {
+                  "weight": 10,
+                  "reps": 10,
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "exerciseId": "tricep_single_arm_ext",
+              "sets": [
+                {
+                  "weight": 6.5,
+                  "reps": 10,
+                  "note": ""
+                },
+                {
+                  "weight": 6.5,
+                  "reps": 10,
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "exerciseId": "lateral_raise_db",
+              "sets": [
+                {
+                  "weight": 8,
+                  "reps": 11,
+                  "note": ""
+                },
+                {
+                  "weight": 8,
+                  "reps": 11,
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "notes": "",
+          "muscleGroups": [
+            "back",
+            "biceps",
+            "chest",
+            "triceps",
+            "shoulders"
+          ]
+        },
+        {
           "id": "1798113190649-44jee",
           "date": "2026-12-24",
           "dayId": "user_default_legs",
