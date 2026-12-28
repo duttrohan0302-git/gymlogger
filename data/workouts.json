@@ -703,6 +703,158 @@
       "generalNotes": "Taking it easy from 7th dec till doctor clears me regarding vitreous tag in my left retina \n2 heavy sets, 1 light set",
       "sessions": [
         {
+          "id": "1798458163951-dhk1z",
+          "date": "2026-12-28",
+          "dayId": "user_default_push",
+          "dayName": "Push",
+          "bodyWeight": null,
+          "exercises": [
+            {
+              "exerciseId": "custom_pull_ups_1798031195202",
+              "sets": [
+                {
+                  "weight": null,
+                  "reps": 6,
+                  "note": ""
+                }
+              ],
+              "note": "",
+              "variant": "Bodyweight"
+            },
+            {
+              "exerciseId": "inclined_db_press",
+              "sets": [
+                {
+                  "weight": 18,
+                  "reps": 12,
+                  "note": ""
+                },
+                {
+                  "weight": 18,
+                  "reps": 12,
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "exerciseId": "chest_press_machine",
+              "sets": [
+                {
+                  "weight": 32,
+                  "reps": 10,
+                  "note": ""
+                },
+                {
+                  "weight": 32,
+                  "reps": 12,
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "exerciseId": "machine_shoulder_press",
+              "sets": [
+                {
+                  "weight": 27,
+                  "reps": 9,
+                  "note": ""
+                },
+                {
+                  "weight": 27,
+                  "reps": 10,
+                  "note": ""
+                }
+              ],
+              "variant": "Stack machine"
+            },
+            {
+              "exerciseId": "pec_fly_machine",
+              "sets": [
+                {
+                  "weight": 32,
+                  "reps": 10,
+                  "note": ""
+                },
+                {
+                  "weight": 32,
+                  "reps": 10,
+                  "note": ""
+                }
+              ],
+              "variant": "Elbow pectoral fly"
+            },
+            {
+              "exerciseId": "weighted_dips",
+              "sets": [
+                {
+                  "weight": 0,
+                  "reps": 8,
+                  "note": ""
+                },
+                {
+                  "weight": 0,
+                  "reps": 6,
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "exerciseId": "tricep_straight_bar",
+              "sets": [
+                {
+                  "weight": 13.5,
+                  "reps": 10,
+                  "note": ""
+                },
+                {
+                  "weight": 13.5,
+                  "reps": 13,
+                  "note": ""
+                }
+              ],
+              "variant": "Rope"
+            },
+            {
+              "exerciseId": "tricep_overhead_rope",
+              "sets": [
+                {
+                  "weight": 13.5,
+                  "reps": 11,
+                  "note": ""
+                },
+                {
+                  "weight": 13.5,
+                  "reps": 10,
+                  "note": ""
+                }
+              ],
+              "variant": "Rod"
+            },
+            {
+              "exerciseId": "lateral_raise_db",
+              "sets": [
+                {
+                  "weight": 8,
+                  "reps": 11,
+                  "note": ""
+                },
+                {
+                  "weight": 8,
+                  "reps": 11,
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "notes": "",
+          "muscleGroups": [
+            "back",
+            "chest",
+            "triceps",
+            "shoulders"
+          ]
+        },
+        {
           "id": "1798199956291-fqfv0",
           "date": "2026-12-25",
           "dayId": "user_default_upper",
