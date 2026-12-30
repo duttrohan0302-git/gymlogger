@@ -703,6 +703,127 @@
       "generalNotes": "Taking it easy from 7th dec till doctor clears me regarding vitreous tag in my left retina \n2 heavy sets, 1 light set",
       "sessions": [
         {
+          "id": "1798629945468-wfyja",
+          "date": "2026-12-30",
+          "dayId": "user_default_pull",
+          "dayName": "Pull",
+          "bodyWeight": null,
+          "exercises": [
+            {
+              "exerciseId": "custom_pull_ups_1798031195202",
+              "sets": [
+                {
+                  "weight": null,
+                  "reps": 6,
+                  "note": ""
+                }
+              ],
+              "variant": "Bodyweight"
+            },
+            {
+              "exerciseId": "lat_pulldown",
+              "sets": [
+                {
+                  "weight": 45,
+                  "reps": 12,
+                  "note": ""
+                },
+                {
+                  "weight": 45,
+                  "reps": 12,
+                  "note": ""
+                }
+              ],
+              "variant": "Wide bar"
+            },
+            {
+              "exerciseId": "rear_delt_machine",
+              "sets": [
+                {
+                  "weight": 39,
+                  "reps": 10,
+                  "note": ""
+                },
+                {
+                  "weight": 39,
+                  "reps": 10,
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "exerciseId": "chest_supported_row",
+              "sets": [
+                {
+                  "weight": 39,
+                  "reps": 10,
+                  "note": ""
+                },
+                {
+                  "weight": 39,
+                  "reps": 10,
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "exerciseId": "inclined_curl_db",
+              "sets": [
+                {
+                  "weight": 10,
+                  "reps": 12,
+                  "note": ""
+                },
+                {
+                  "weight": 10,
+                  "reps": 11,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "cross_body_hammer_curl",
+              "sets": [
+                {
+                  "weight": 10,
+                  "reps": 12,
+                  "note": ""
+                },
+                {
+                  "weight": 10,
+                  "reps": 12,
+                  "note": ""
+                }
+              ],
+              "note": "",
+              "variant": "Cross body"
+            },
+            {
+              "exerciseId": "dumbbell_shrugs",
+              "sets": [
+                {
+                  "weight": 20,
+                  "reps": 16,
+                  "note": ""
+                },
+                {
+                  "weight": 20,
+                  "reps": 16,
+                  "note": ""
+                }
+              ],
+              "variant": "Dumbbell"
+            }
+          ],
+          "notes": "",
+          "muscleGroups": [
+            "back",
+            "biceps",
+            "shoulders"
+          ]
+        },
+        {
           "id": "1798458163951-dhk1z",
           "date": "2026-12-28",
           "dayId": "user_default_push",
