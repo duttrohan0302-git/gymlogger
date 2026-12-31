@@ -703,6 +703,135 @@
       "generalNotes": "Taking it easy from 7th dec till doctor clears me regarding vitreous tag in my left retina \n2 heavy sets, 1 light set",
       "sessions": [
         {
+          "id": "1798714927398-15u63",
+          "date": "2026-12-31",
+          "dayId": "user_default_lower",
+          "dayName": "Lower",
+          "bodyWeight": null,
+          "exercises": [
+            {
+              "exerciseId": "hack_squat",
+              "sets": [
+                {
+                  "weight": 40,
+                  "reps": 8,
+                  "note": ""
+                },
+                {
+                  "weight": 40,
+                  "reps": 8,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "custom_rdl_barbell_1777542610999",
+              "sets": [
+                {
+                  "weight": 40,
+                  "reps": 12,
+                  "note": ""
+                },
+                {
+                  "weight": 40,
+                  "reps": 12,
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "exerciseId": "leg_curl",
+              "sets": [
+                {
+                  "weight": 39,
+                  "reps": 12,
+                  "note": ""
+                },
+                {
+                  "weight": 39,
+                  "reps": 11,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "leg_press_sitting",
+              "sets": [
+                {
+                  "weight": 52,
+                  "reps": 12,
+                  "note": ""
+                },
+                {
+                  "weight": 52,
+                  "reps": 12,
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "exerciseId": "calves",
+              "sets": [
+                {
+                  "weight": 20,
+                  "reps": 15,
+                  "note": ""
+                },
+                {
+                  "weight": 20,
+                  "reps": 15,
+                  "note": ""
+                }
+              ],
+              "variant": "Standing"
+            },
+            {
+              "exerciseId": "abs_crunch_rope",
+              "sets": [
+                {
+                  "weight": 22.5,
+                  "reps": 16,
+                  "note": ""
+                },
+                {
+                  "weight": 22.5,
+                  "reps": 16,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            },
+            {
+              "exerciseId": "hanging_leg_raises",
+              "sets": [
+                {
+                  "weight": null,
+                  "reps": 12,
+                  "note": ""
+                },
+                {
+                  "weight": 8,
+                  "reps": 12,
+                  "note": ""
+                },
+                {
+                  "weight": 8,
+                  "reps": 12,
+                  "note": ""
+                }
+              ],
+              "note": ""
+            }
+          ],
+          "notes": "",
+          "muscleGroups": [
+            "abs",
+            "legs"
+          ]
+        },
+        {
           "id": "1798629945468-wfyja",
           "date": "2026-12-30",
           "dayId": "user_default_pull",
